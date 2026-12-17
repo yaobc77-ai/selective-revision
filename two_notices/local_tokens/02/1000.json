@@ -1,0 +1,44 @@
+{
+  "D_eval": {
+    "max": 1087,
+    "min": 455,
+    "rows": 3904,
+    "token_bindings": "636858e9b2b4393617a319953c76ce3c3d579817431a5378447f0003d34e8d81"
+  },
+  "D_train": {
+    "max": 999,
+    "min": 289,
+    "rows": 1760,
+    "token_bindings": "d03e84bb5e177244ebdff23cec2aeb102b40fc3a483f0a48ef4121dddf047761"
+  },
+  "U_eval": {
+    "max": 1087,
+    "min": 455,
+    "rows": 3904,
+    "token_bindings": "a031b48a2d6ed993eaf92d42c1bea0b4560f465fbaba66dc1712f3c0e6cfc9a1"
+  },
+  "U_train": {
+    "max": 999,
+    "min": 289,
+    "rows": 1760,
+    "token_bindings": "98cba16eca14744ffecb7336edf58abece4976c02e6ebd5e61fd5e3cf02a320b"
+  },
+  "base": {
+    "max": 1078,
+    "min": 506,
+    "rows": 128,
+    "token_bindings": "79adbd7d002296edfbea63e7c753dc87b24e977073ca0e5abc5baa3ad14be7c7"
+  },
+  "pre": {
+    "max": 965,
+    "min": 455,
+    "rows": 1248,
+    "token_bindings": "6231dd5e4550068030d6aa732dc167313ded4309e132c26a217c5915dbb4ae12"
+  },
+  "stage1": {
+    "max": 999,
+    "min": 272,
+    "rows": 640,
+    "token_bindings": "c00d08fba4e70a6fda021f50917aaccd85c27b18193959bf20db3d84f91863fe"
+  }
+}

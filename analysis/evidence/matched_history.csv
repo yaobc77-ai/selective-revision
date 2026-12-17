@@ -1,0 +1,13 @@
+run_id,block,history,recipe,seed,comparison,paired_run,n,both_g_correct,both_y_correct,before_y_error,after_y_error,wrong_to_right,right_to_wrong
+symbolic_0100_cot_noB_seed42,symbolic,H0100,cot_noB,42,noB→B,symbolic_0100_cot_B_seed42,64,45,4,41,0,41,0
+symbolic_0100_cot_noB_seed42,symbolic,H0100,cot_noB,42,N1→FNEW,symbolic_0100_cot_noB_seed42,64,45,3,42,7,35,0
+symbolic_1000_cot_noB_seed42,symbolic,H1000,cot_noB,42,noB→B,symbolic_1000_cot_B_seed42,64,42,0,42,0,42,0
+symbolic_1000_cot_noB_seed42,symbolic,H1000,cot_noB,42,N1→FNEW,symbolic_1000_cot_noB_seed42,64,45,0,45,1,44,0
+symbolic_0100_cot_noB_seed43,symbolic,H0100,cot_noB,43,noB→B,symbolic_0100_cot_B_seed43,64,35,2,33,0,33,0
+symbolic_0100_cot_noB_seed43,symbolic,H0100,cot_noB,43,N1→FNEW,symbolic_0100_cot_noB_seed43,64,36,2,34,12,22,0
+symbolic_1000_cot_noB_seed43,symbolic,H1000,cot_noB,43,noB→B,symbolic_1000_cot_B_seed43,64,10,0,10,0,10,0
+symbolic_1000_cot_noB_seed43,symbolic,H1000,cot_noB,43,N1→FNEW,symbolic_1000_cot_noB_seed43,64,3,0,3,1,2,0
+symbolic_0100_cot_noB_seed44,symbolic,H0100,cot_noB,44,noB→B,symbolic_0100_cot_B_seed44,64,49,0,49,0,49,0
+symbolic_0100_cot_noB_seed44,symbolic,H0100,cot_noB,44,N1→FNEW,symbolic_0100_cot_noB_seed44,64,49,0,49,29,20,0
+symbolic_1000_cot_noB_seed44,symbolic,H1000,cot_noB,44,noB→B,symbolic_1000_cot_B_seed44,64,0,0,0,0,0,0
+symbolic_1000_cot_noB_seed44,symbolic,H1000,cot_noB,44,N1→FNEW,symbolic_1000_cot_noB_seed44,64,36,3,33,0,33,0

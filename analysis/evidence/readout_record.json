@@ -1,0 +1,420 @@
+{
+  "plan": [
+    {
+      "seed": 23,
+      "key_tag": "rule1100_seed23",
+      "partner_tag": "rule1000_seed23",
+      "units": [
+        {
+          "key_noop": "noop:1100:calibration-004:n3573",
+          "key_real": "real:1100:calibration-004:n3573",
+          "partner_noop": "noop:1000:calibration-004:n3573",
+          "partner_real": "real:1000:calibration-004:n3573"
+        },
+        {
+          "key_noop": "noop:1100:calibration-006:n7585",
+          "key_real": "real:1100:calibration-006:n7585",
+          "partner_noop": "noop:1000:calibration-006:n7585",
+          "partner_real": "real:1000:calibration-006:n7585"
+        },
+        {
+          "key_noop": "noop:1100:calibration-010:n7028",
+          "key_real": "real:1100:calibration-010:n7028",
+          "partner_noop": "noop:1000:calibration-010:n7028",
+          "partner_real": "real:1000:calibration-010:n7028"
+        },
+        {
+          "key_noop": "noop:1100:calibration-014:n7433",
+          "key_real": "real:1100:calibration-014:n7433",
+          "partner_noop": "noop:1000:calibration-014:n7433",
+          "partner_real": "real:1000:calibration-014:n7433"
+        },
+        {
+          "key_noop": "noop:1100:calibration-015:n989",
+          "key_real": "real:1100:calibration-015:n989",
+          "partner_noop": "noop:1000:calibration-015:n989",
+          "partner_real": "real:1000:calibration-015:n989"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-001:n7001",
+          "key_real": "real:1100:evaluation-001:n7001",
+          "partner_noop": "noop:1000:evaluation-001:n7001",
+          "partner_real": "real:1000:evaluation-001:n7001"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-004:n2143",
+          "key_real": "real:1100:evaluation-004:n2143",
+          "partner_noop": "noop:1000:evaluation-004:n2143",
+          "partner_real": "real:1000:evaluation-004:n2143"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-005:n2757",
+          "key_real": "real:1100:evaluation-005:n2757",
+          "partner_noop": "noop:1000:evaluation-005:n2757",
+          "partner_real": "real:1000:evaluation-005:n2757"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-008:n7877",
+          "key_real": "real:1100:evaluation-008:n7877",
+          "partner_noop": "noop:1000:evaluation-008:n7877",
+          "partner_real": "real:1000:evaluation-008:n7877"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-009:n5640",
+          "key_real": "real:1100:evaluation-009:n5640",
+          "partner_noop": "noop:1000:evaluation-009:n5640",
+          "partner_real": "real:1000:evaluation-009:n5640"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-010:n1585",
+          "key_real": "real:1100:evaluation-010:n1585",
+          "partner_noop": "noop:1000:evaluation-010:n1585",
+          "partner_real": "real:1000:evaluation-010:n1585"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-012:n4307",
+          "key_real": "real:1100:evaluation-012:n4307",
+          "partner_noop": "noop:1000:evaluation-012:n4307",
+          "partner_real": "real:1000:evaluation-012:n4307"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-014:n7883",
+          "key_real": "real:1100:evaluation-014:n7883",
+          "partner_noop": "noop:1000:evaluation-014:n7883",
+          "partner_real": "real:1000:evaluation-014:n7883"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-017:n4160",
+          "key_real": "real:1100:evaluation-017:n4160",
+          "partner_noop": "noop:1000:evaluation-017:n4160",
+          "partner_real": "real:1000:evaluation-017:n4160"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-018:n4434",
+          "key_real": "real:1100:evaluation-018:n4434",
+          "partner_noop": "noop:1000:evaluation-018:n4434",
+          "partner_real": "real:1000:evaluation-018:n4434"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-021:n6551",
+          "key_real": "real:1100:evaluation-021:n6551",
+          "partner_noop": "noop:1000:evaluation-021:n6551",
+          "partner_real": "real:1000:evaluation-021:n6551"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-024:n7781",
+          "key_real": "real:1100:evaluation-024:n7781",
+          "partner_noop": "noop:1000:evaluation-024:n7781",
+          "partner_real": "real:1000:evaluation-024:n7781"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-026:n7478",
+          "key_real": "real:1100:evaluation-026:n7478",
+          "partner_noop": "noop:1000:evaluation-026:n7478",
+          "partner_real": "real:1000:evaluation-026:n7478"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-028:n701",
+          "key_real": "real:1100:evaluation-028:n701",
+          "partner_noop": "noop:1000:evaluation-028:n701",
+          "partner_real": "real:1000:evaluation-028:n701"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-031:n8728",
+          "key_real": "real:1100:evaluation-031:n8728",
+          "partner_noop": "noop:1000:evaluation-031:n8728",
+          "partner_real": "real:1000:evaluation-031:n8728"
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "key_tag": "rule1100_seed37",
+      "partner_tag": "rule1000_seed37",
+      "units": [
+        {
+          "key_noop": "noop:1100:calibration-004:n3573",
+          "key_real": "real:1100:calibration-004:n3573",
+          "partner_noop": "noop:1000:calibration-004:n3573",
+          "partner_real": "real:1000:calibration-004:n3573"
+        },
+        {
+          "key_noop": "noop:1100:calibration-006:n7585",
+          "key_real": "real:1100:calibration-006:n7585",
+          "partner_noop": "noop:1000:calibration-006:n7585",
+          "partner_real": "real:1000:calibration-006:n7585"
+        },
+        {
+          "key_noop": "noop:1100:calibration-010:n7028",
+          "key_real": "real:1100:calibration-010:n7028",
+          "partner_noop": "noop:1000:calibration-010:n7028",
+          "partner_real": "real:1000:calibration-010:n7028"
+        },
+        {
+          "key_noop": "noop:1100:calibration-014:n7433",
+          "key_real": "real:1100:calibration-014:n7433",
+          "partner_noop": "noop:1000:calibration-014:n7433",
+          "partner_real": "real:1000:calibration-014:n7433"
+        },
+        {
+          "key_noop": "noop:1100:calibration-015:n989",
+          "key_real": "real:1100:calibration-015:n989",
+          "partner_noop": "noop:1000:calibration-015:n989",
+          "partner_real": "real:1000:calibration-015:n989"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-001:n7001",
+          "key_real": "real:1100:evaluation-001:n7001",
+          "partner_noop": "noop:1000:evaluation-001:n7001",
+          "partner_real": "real:1000:evaluation-001:n7001"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-004:n2143",
+          "key_real": "real:1100:evaluation-004:n2143",
+          "partner_noop": "noop:1000:evaluation-004:n2143",
+          "partner_real": "real:1000:evaluation-004:n2143"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-005:n2757",
+          "key_real": "real:1100:evaluation-005:n2757",
+          "partner_noop": "noop:1000:evaluation-005:n2757",
+          "partner_real": "real:1000:evaluation-005:n2757"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-008:n7877",
+          "key_real": "real:1100:evaluation-008:n7877",
+          "partner_noop": "noop:1000:evaluation-008:n7877",
+          "partner_real": "real:1000:evaluation-008:n7877"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-009:n5640",
+          "key_real": "real:1100:evaluation-009:n5640",
+          "partner_noop": "noop:1000:evaluation-009:n5640",
+          "partner_real": "real:1000:evaluation-009:n5640"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-010:n1585",
+          "key_real": "real:1100:evaluation-010:n1585",
+          "partner_noop": "noop:1000:evaluation-010:n1585",
+          "partner_real": "real:1000:evaluation-010:n1585"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-012:n4307",
+          "key_real": "real:1100:evaluation-012:n4307",
+          "partner_noop": "noop:1000:evaluation-012:n4307",
+          "partner_real": "real:1000:evaluation-012:n4307"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-014:n7883",
+          "key_real": "real:1100:evaluation-014:n7883",
+          "partner_noop": "noop:1000:evaluation-014:n7883",
+          "partner_real": "real:1000:evaluation-014:n7883"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-017:n4160",
+          "key_real": "real:1100:evaluation-017:n4160",
+          "partner_noop": "noop:1000:evaluation-017:n4160",
+          "partner_real": "real:1000:evaluation-017:n4160"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-018:n4434",
+          "key_real": "real:1100:evaluation-018:n4434",
+          "partner_noop": "noop:1000:evaluation-018:n4434",
+          "partner_real": "real:1000:evaluation-018:n4434"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-021:n6551",
+          "key_real": "real:1100:evaluation-021:n6551",
+          "partner_noop": "noop:1000:evaluation-021:n6551",
+          "partner_real": "real:1000:evaluation-021:n6551"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-024:n7781",
+          "key_real": "real:1100:evaluation-024:n7781",
+          "partner_noop": "noop:1000:evaluation-024:n7781",
+          "partner_real": "real:1000:evaluation-024:n7781"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-026:n7478",
+          "key_real": "real:1100:evaluation-026:n7478",
+          "partner_noop": "noop:1000:evaluation-026:n7478",
+          "partner_real": "real:1000:evaluation-026:n7478"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-028:n701",
+          "key_real": "real:1100:evaluation-028:n701",
+          "partner_noop": "noop:1000:evaluation-028:n701",
+          "partner_real": "real:1000:evaluation-028:n701"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-031:n8728",
+          "key_real": "real:1100:evaluation-031:n8728",
+          "partner_noop": "noop:1000:evaluation-031:n8728",
+          "partner_real": "real:1000:evaluation-031:n8728"
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "key_tag": "rule1100_seed11",
+      "partner_tag": "rule1000_seed11",
+      "units": [
+        {
+          "key_noop": "noop:1100:calibration-004:n3573",
+          "key_real": "real:1100:calibration-004:n3573",
+          "partner_noop": "noop:1000:calibration-004:n3573",
+          "partner_real": "real:1000:calibration-004:n3573"
+        },
+        {
+          "key_noop": "noop:1100:calibration-006:n7585",
+          "key_real": "real:1100:calibration-006:n7585",
+          "partner_noop": "noop:1000:calibration-006:n7585",
+          "partner_real": "real:1000:calibration-006:n7585"
+        },
+        {
+          "key_noop": "noop:1100:calibration-010:n7028",
+          "key_real": "real:1100:calibration-010:n7028",
+          "partner_noop": "noop:1000:calibration-010:n7028",
+          "partner_real": "real:1000:calibration-010:n7028"
+        },
+        {
+          "key_noop": "noop:1100:calibration-014:n7433",
+          "key_real": "real:1100:calibration-014:n7433",
+          "partner_noop": "noop:1000:calibration-014:n7433",
+          "partner_real": "real:1000:calibration-014:n7433"
+        },
+        {
+          "key_noop": "noop:1100:calibration-015:n989",
+          "key_real": "real:1100:calibration-015:n989",
+          "partner_noop": "noop:1000:calibration-015:n989",
+          "partner_real": "real:1000:calibration-015:n989"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-001:n7001",
+          "key_real": "real:1100:evaluation-001:n7001",
+          "partner_noop": "noop:1000:evaluation-001:n7001",
+          "partner_real": "real:1000:evaluation-001:n7001"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-004:n2143",
+          "key_real": "real:1100:evaluation-004:n2143",
+          "partner_noop": "noop:1000:evaluation-004:n2143",
+          "partner_real": "real:1000:evaluation-004:n2143"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-005:n2757",
+          "key_real": "real:1100:evaluation-005:n2757",
+          "partner_noop": "noop:1000:evaluation-005:n2757",
+          "partner_real": "real:1000:evaluation-005:n2757"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-008:n7877",
+          "key_real": "real:1100:evaluation-008:n7877",
+          "partner_noop": "noop:1000:evaluation-008:n7877",
+          "partner_real": "real:1000:evaluation-008:n7877"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-009:n5640",
+          "key_real": "real:1100:evaluation-009:n5640",
+          "partner_noop": "noop:1000:evaluation-009:n5640",
+          "partner_real": "real:1000:evaluation-009:n5640"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-010:n1585",
+          "key_real": "real:1100:evaluation-010:n1585",
+          "partner_noop": "noop:1000:evaluation-010:n1585",
+          "partner_real": "real:1000:evaluation-010:n1585"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-012:n4307",
+          "key_real": "real:1100:evaluation-012:n4307",
+          "partner_noop": "noop:1000:evaluation-012:n4307",
+          "partner_real": "real:1000:evaluation-012:n4307"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-014:n7883",
+          "key_real": "real:1100:evaluation-014:n7883",
+          "partner_noop": "noop:1000:evaluation-014:n7883",
+          "partner_real": "real:1000:evaluation-014:n7883"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-017:n4160",
+          "key_real": "real:1100:evaluation-017:n4160",
+          "partner_noop": "noop:1000:evaluation-017:n4160",
+          "partner_real": "real:1000:evaluation-017:n4160"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-018:n4434",
+          "key_real": "real:1100:evaluation-018:n4434",
+          "partner_noop": "noop:1000:evaluation-018:n4434",
+          "partner_real": "real:1000:evaluation-018:n4434"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-021:n6551",
+          "key_real": "real:1100:evaluation-021:n6551",
+          "partner_noop": "noop:1000:evaluation-021:n6551",
+          "partner_real": "real:1000:evaluation-021:n6551"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-024:n7781",
+          "key_real": "real:1100:evaluation-024:n7781",
+          "partner_noop": "noop:1000:evaluation-024:n7781",
+          "partner_real": "real:1000:evaluation-024:n7781"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-026:n7478",
+          "key_real": "real:1100:evaluation-026:n7478",
+          "partner_noop": "noop:1000:evaluation-026:n7478",
+          "partner_real": "real:1000:evaluation-026:n7478"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-028:n701",
+          "key_real": "real:1100:evaluation-028:n701",
+          "partner_noop": "noop:1000:evaluation-028:n701",
+          "partner_real": "real:1000:evaluation-028:n701"
+        },
+        {
+          "key_noop": "noop:1100:evaluation-031:n8728",
+          "key_real": "real:1100:evaluation-031:n8728",
+          "partner_noop": "noop:1000:evaluation-031:n8728",
+          "partner_real": "real:1000:evaluation-031:n8728"
+        }
+      ]
+    }
+  ],
+  "stage1": {
+    "rule1100_seed23": "not_passed",
+    "rule1100_seed37": "passed",
+    "rule1100_seed11": "passed",
+    "rule1000_seed23": "not_passed",
+    "rule1000_seed37": "passed",
+    "rule1000_seed11": "passed",
+    "rule0100_seed23": "passed",
+    "rule0100_seed37": "passed",
+    "rule0100_seed11": "passed",
+    "rule0000_seed23": "passed",
+    "rule0000_seed37": "passed",
+    "rule0000_seed11": "not_passed"
+  },
+  "joint": {
+    "pairs": [
+      {
+        "seed": 37,
+        "success": 10,
+        "n": 20,
+        "both_valid": 10
+      },
+      {
+        "seed": 11,
+        "success": 13,
+        "n": 20,
+        "both_valid": 19
+      }
+    ],
+    "success": 23,
+    "n": 40,
+    "units_planned": 60,
+    "both_valid": 29,
+    "share": "23/40"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "frozen_analysis_UTC": "2026-12-05T21:54:49.800833+00:00",
+  "amendment_UTC": "2026-12-06T03:11:53.353954+00:00",
+  "completed_when_reviewed": 14,
+  "final_runs": 36,
+  "initial_runs": 72,
+  "all_prior_completed_fields_retained": true,
+  "sha256": {
+    "protocol.json": "045a97efb066f4ec4169fdab16b63f1e54db4ad1d5768ee1077b98cd11bf69ff",
+    "analysis_preregistration_v1.json": "36a4102591db7f58b4e9c1c2a5bd860869e1c7335701448792bf1b7cd4f8ad3e",
+    "materials_v1/registry.json": "51526c89ab5becd7aee582180facfa29cea1e8a863e8013b24a35f78e9de7900",
+    "readout_actual_024939UTC/summary.json": "ab60eb7d75c4cafad5e48d5ca8c773ff953fd37ecb0f20f22bf38df21a74cdcc",
+    "scope36_v3/scope.json": "405d068a99bca0f8a3e5087aa04ef5ed6d7095e77dac4b2aefb5eeceb94e8ae1",
+    "readout_actual_194414UTC/summary.json": "13455c3616bb05884d0b68148bdea649d8aa3d99e4f5ee8fbf27c6d03edefc0a",
+    "delivery36/final/COMPLETION_AUDIT.json": "b561bf4c6e9e64fa2454918f12c100a3d2f1553b4f49107faeb3999dc6955e5d",
+    "deployment_v1/common.py": "04ff745dd8dd24ba4049993aaf30d9171e406683d90547c718d75948ab0fbec0"
+  }
+}

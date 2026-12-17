@@ -1,0 +1,41 @@
+{
+  "model": {
+    "architecture_family": "qwen3_5_text",
+    "attn_implementation": "flash_attention_2",
+    "bos_token_id": 248044,
+    "chat_template_file_sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+    "chat_template_hash": "924d3fcc64873b375d5909e8a664ba0aca97c9d6381f5ebda004d1b8a2fb4d64",
+    "chat_template_kwargs": {
+      "enable_thinking": false,
+      "preserve_thinking": false
+    },
+    "compute_dtype": "bfloat16",
+    "device": "cuda:0",
+    "eos_token_ids": [
+      248046,
+      248044
+    ],
+    "expected_text_layers": 64,
+    "expected_text_parameters": 26895998464,
+    "gradient_checkpointing": true,
+    "load_in_4bit": false,
+    "local_files_only": true,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "lora_rank": 16,
+    "model_id": "Qwen/Qwen3.8-27B",
+    "pad_token_id": 248044,
+    "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+    "token_chunk_size": 32,
+    "tokenizer_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+    "trust_remote_code": false
+  },
+  "menu": {
+    "max_input_tokens": 8192,
+    "max_sequence_tokens": 12288
+  },
+  "optimizer": {
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0
+  }
+}

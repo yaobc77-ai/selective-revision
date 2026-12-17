@@ -1,0 +1,7 @@
+rule_id,rule,seed,n_per_condition,boundary_correct,change_correct,weakest_condition,pass_all
+0100,ALL/ALL,42,64,63,59,59,0
+0100,ALL/ALL,43,64,63,62,58,0
+0100,ALL/ALL,44,64,60,64,60,0
+1000,ANY/ANY,42,64,64,48,48,0
+1000,ANY/ANY,43,64,64,60,60,0
+1000,ANY/ANY,44,64,64,64,64,1

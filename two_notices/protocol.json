@@ -1,0 +1,74 @@
+{
+  "independent_human_review": false,
+  "jobs": {
+    "01/0100": {
+      "order": "UD",
+      "seed": 447036089
+    },
+    "01/1000": {
+      "order": "DU",
+      "seed": 447036089
+    },
+    "02/0100": {
+      "order": "DU",
+      "seed": 1632972553
+    },
+    "02/1000": {
+      "order": "UD",
+      "seed": 1632972553
+    },
+    "03/0100": {
+      "order": "UD",
+      "seed": 648193373
+    },
+    "03/1000": {
+      "order": "DU",
+      "seed": 648193373
+    },
+    "04/0100": {
+      "order": "DU",
+      "seed": 297301011
+    },
+    "04/1000": {
+      "order": "UD",
+      "seed": 297301011
+    },
+    "05/0100": {
+      "order": "UD",
+      "seed": 1068581335
+    },
+    "05/1000": {
+      "order": "DU",
+      "seed": 1068581335
+    },
+    "06/0100": {
+      "order": "DU",
+      "seed": 1101161632
+    },
+    "06/1000": {
+      "order": "UD",
+      "seed": 1101161632
+    },
+    "07/0100": {
+      "order": "UD",
+      "seed": 1320864688
+    },
+    "07/1000": {
+      "order": "DU",
+      "seed": 1320864688
+    },
+    "08/0100": {
+      "order": "DU",
+      "seed": 1464082738
+    },
+    "08/1000": {
+      "order": "UD",
+      "seed": 1464082738
+    }
+  },
+  "max_seconds": 43200,
+  "nominal_updates": 16640,
+  "precommitted_order": "UD and DU balanced within each history; identical restored optimizer+RNG",
+  "registered_answers": 146944,
+  "version": "acl_scope_v2"
+}

@@ -1,0 +1,4 @@
+﻿subset,n,local_right,full_right,wrong_to_right,right_to_wrong,both_right,both_wrong
+all,384,16,255,240,1,15,128
+both_group_vectors_correct,214,8,164,156,0,8,50
+remaining,170,8,91,84,1,7,78

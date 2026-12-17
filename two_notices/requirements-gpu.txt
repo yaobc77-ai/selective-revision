@@ -1,0 +1,14 @@
+# Original checked GPU packages. Use CUDA 12.8-compatible wheels.
+torch==2.8.0+cu128
+triton==3.4.0
+causal-conv1d==1.7.0
+fla-core==0.4.2
+flash-attn==2.8.3
+flash-linear-attention==0.4.2
+peft==0.20.0
+tokenizers==0.22.2
+transformers==5.13.0
+huggingface-hub
+jinja2
+numpy
+

@@ -1,0 +1,8 @@
+{
+  "implementation": "local raw tokenizers + official template",
+  "max_tokens": 1157,
+  "models": 0,
+  "pairs": 16,
+  "passed": true,
+  "rows": 213504
+}

@@ -1,0 +1,68 @@
+{
+  "validation": {
+    "passed": true,
+    "reader_kind": "model_agent",
+    "texts": 24,
+    "strata": {
+      "base": 8,
+      "noop": 8,
+      "real": 8
+    },
+    "by_kind": {
+      "fact": {
+        "agree": 119,
+        "conflict": 1,
+        "program_only": 0,
+        "reader_only": 14,
+        "program_claims": 120,
+        "reader_claims": 134,
+        "program_claims_the_reader_agrees_with": {
+          "k": 119,
+          "n": 120,
+          "share": 0.9917
+        },
+        "reader_claims_the_program_caught": {
+          "k": 119,
+          "n": 134,
+          "share": 0.8881
+        }
+      },
+      "intermediate_result": {
+        "agree": 62,
+        "conflict": 0,
+        "program_only": 1,
+        "reader_only": 22,
+        "program_claims": 63,
+        "reader_claims": 84,
+        "program_claims_the_reader_agrees_with": {
+          "k": 62,
+          "n": 63,
+          "share": 0.9841
+        },
+        "reader_claims_the_program_caught": {
+          "k": 62,
+          "n": 84,
+          "share": 0.7381
+        }
+      },
+      "queried_result": {
+        "agree": 14,
+        "conflict": 1,
+        "program_only": 0,
+        "reader_only": 9,
+        "program_claims": 15,
+        "reader_claims": 24,
+        "program_claims_the_reader_agrees_with": {
+          "k": 14,
+          "n": 15,
+          "share": 0.9333
+        },
+        "reader_claims_the_program_caught": {
+          "k": 14,
+          "n": 24,
+          "share": 0.5833
+        }
+      }
+    }
+  }
+}

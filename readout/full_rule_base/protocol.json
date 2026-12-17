@@ -1,0 +1,89 @@
+{
+  "model_config": {
+    "model": {
+      "architecture_family": "qwen3_5_text",
+      "attn_implementation": "flash_attention_2",
+      "bos_token_id": 248044,
+      "chat_template_file_sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+      "chat_template_hash": "924d3fcc64873b375d5909e8a664ba0aca97c9d6381f5ebda004d1b8a2fb4d64",
+      "chat_template_kwargs": {
+        "enable_thinking": false,
+        "preserve_thinking": false
+      },
+      "compute_dtype": "bfloat16",
+      "device": "cuda:0",
+      "eos_token_ids": [
+        248046,
+        248044
+      ],
+      "expected_text_layers": 64,
+      "expected_text_parameters": 26895998464,
+      "gradient_checkpointing": true,
+      "load_in_4bit": false,
+      "local_files_only": true,
+      "lora_alpha": 32,
+      "lora_dropout": 0.0,
+      "lora_rank": 16,
+      "model_id": "Qwen/Qwen3.8-27B",
+      "pad_token_id": 248044,
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "token_chunk_size": 32,
+      "tokenizer_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "trust_remote_code": false
+    },
+    "menu": {
+      "max_input_tokens": 8192,
+      "max_sequence_tokens": 12288
+    },
+    "optimizer": {
+      "weight_decay": 0.0,
+      "max_grad_norm": 1.0
+    }
+  },
+  "case_count": 256,
+  "modes": [
+    "R0",
+    "R2"
+  ],
+  "decoding": {
+    "do_sample": true,
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 4096
+  },
+  "seed_policy": "same fixed per-case seed in R0 and R2; SHA256 of base-generation-v1 plus original case id",
+  "runtime_versions": {
+    "causal-conv1d": "1.7.0",
+    "fla-core": "0.4.2",
+    "flash-attn": "2.8.3",
+    "flash-linear-attention": "0.4.2",
+    "peft": "0.20.0",
+    "tokenizers": "0.22.2",
+    "torch": "2.8.0+cu128",
+    "transformers": "5.13.0",
+    "triton": "3.4.0"
+  },
+  "template_difference": "R0 uses enable_thinking=false; R2 uses enable_thinking=true. The pinned template injects its default xhigh system message in R2; R2 inputs are 40 tokens longer. User content stays byte-identical. This compares the model standard modes, not an isolated suffix-only change.",
+  "parser_policy": "strict exact lowercase primary; frozen whole expression/final-line secondary; contradictions, control tokens, truncation and missing stop invalid",
+  "throughput_admission": {
+    "prefix_pairs": 16,
+    "selection": "first family, all four rules and four roles",
+    "estimator": "1.25 * mean pair duration * 240 + 120 seconds",
+    "accuracy_used": false,
+    "prefix_outputs_retained": true,
+    "hard_deadline_retains_unrun": true
+  },
+  "parity_gate": {
+    "manual_standard_max_abs_logit_difference": 1e-05,
+    "zero_lora_max_abs_logit_difference": 1e-05,
+    "require_equal_top1_and_binary": true,
+    "require_greedy_first_token_equal": true,
+    "failure": "stop generation, preserve diagnostics; no auto resubmit"
+  },
+  "order": "case order fixed as material file; R0,R2 for even case index, R2,R0 for odd; same per-case seed",
+  "max_GPU_seconds": 43200,
+  "GPU_cards": 1
+}

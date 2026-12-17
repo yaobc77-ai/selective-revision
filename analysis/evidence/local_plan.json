@@ -1,0 +1,2027 @@
+{
+ "items": {
+  "1100": [
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5319",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5728",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n3573",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5123",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n9930",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n7251",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n7585",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n4418",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n9250",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n8159",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n2393",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n6404",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n5402",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n7028",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n3675",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n6736",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n5709",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n2504",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n2707",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n7433",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n989",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n4091",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n5638",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n7674",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n1057",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-001",
+    "query_id": "n7001",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-004",
+    "query_id": "n2143",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-005",
+    "query_id": "n2757",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-008",
+    "query_id": "n7877",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-009",
+    "query_id": "n5640",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-010",
+    "query_id": "n1585",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-012",
+    "query_id": "n4307",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-014",
+    "query_id": "n7883",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-017",
+    "query_id": "n4160",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-018",
+    "query_id": "n4434",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-021",
+    "query_id": "n6551",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-024",
+    "query_id": "n7781",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-026",
+    "query_id": "n7478",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-028",
+    "query_id": "n701",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-031",
+    "query_id": "n8728",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "key",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   }
+  ],
+  "1000": [
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5319",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5728",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n3573",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5123",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n9930",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n7251",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n7585",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n4418",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n9250",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n8159",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 0,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n2393",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n6404",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n5402",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n7028",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n3675",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 0,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n6736",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n5709",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n2504",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n2707",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n7433",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n989",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n4091",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n5638",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n7674",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n1057",
+    "old": 1,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-001",
+    "query_id": "n7001",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-004",
+    "query_id": "n2143",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-005",
+    "query_id": "n2757",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-008",
+    "query_id": "n7877",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-009",
+    "query_id": "n5640",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-010",
+    "query_id": "n1585",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-012",
+    "query_id": "n4307",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-014",
+    "query_id": "n7883",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-017",
+    "query_id": "n4160",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-018",
+    "query_id": "n4434",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-021",
+    "query_id": "n6551",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-024",
+    "query_id": "n7781",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-026",
+    "query_id": "n7478",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-028",
+    "query_id": "n701",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "evaluation-031",
+    "query_id": "n8728",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   }
+  ],
+  "0100": [
+   {
+    "family_id": "calibration-002",
+    "query_id": "n1808",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-002",
+    "query_id": "n2583",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-002",
+    "query_id": "n512",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "keep",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-002",
+    "query_id": "n8538",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-002",
+    "query_id": "n3502",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5319",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "keep",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5728",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n3573",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5123",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n9930",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n4670",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n9449",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n260",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n2540",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n8742",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "keep",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n6640",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n641",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "keep",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n1156",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "keep",
+    "other_b_noop": 1,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n5184",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n6559",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n6736",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n5709",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n2504",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n2707",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "keep",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n7433",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n989",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 1,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n4091",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n5638",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 1,
+    "item_class": "keep",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n7674",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n1057",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   }
+  ],
+  "0000": [
+   {
+    "family_id": "calibration-002",
+    "query_id": "n1808",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-002",
+    "query_id": "n2583",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 0,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-002",
+    "query_id": "n512",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "key",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-002",
+    "query_id": "n8538",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-002",
+    "query_id": "n3502",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5319",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "key",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5728",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n3573",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5123",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n9930",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n4670",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n9449",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n260",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n2540",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 0,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n8742",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "key",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n6640",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n641",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "key",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n1156",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "keep",
+    "other_b_noop": 0,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n5184",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n6559",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n6736",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n5709",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n2504",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n2707",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "key",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n7433",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n989",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": true
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n4091",
+    "old": 1,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "stable",
+    "other_b_noop": 1,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n5638",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 0,
+    "item_class": "key",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n7674",
+    "old": 0,
+    "target_real": 0,
+    "other_b_real": 0,
+    "item_class": "stable",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n1057",
+    "old": 0,
+    "target_real": 1,
+    "other_b_real": 1,
+    "item_class": "change",
+    "other_b_noop": 0,
+    "discriminating_noop": false
+   }
+  ]
+ },
+ "base_items": {
+  "all": [
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5319",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5728",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n3573",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5123",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n9930",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n7251",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n7585",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n4418",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n9250",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-006",
+    "query_id": "n8159",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n2393",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n6404",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n5402",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n7028",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-010",
+    "query_id": "n3675",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n6736",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n5709",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n2504",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n2707",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n7433",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n989",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n4091",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n5638",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n7674",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n1057",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "evaluation-001",
+    "query_id": "n7001",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-004",
+    "query_id": "n2143",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-005",
+    "query_id": "n2757",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-008",
+    "query_id": "n7877",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-009",
+    "query_id": "n5640",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-010",
+    "query_id": "n1585",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-012",
+    "query_id": "n4307",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-014",
+    "query_id": "n7883",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-017",
+    "query_id": "n4160",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-018",
+    "query_id": "n4434",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-021",
+    "query_id": "n6551",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-024",
+    "query_id": "n7781",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-026",
+    "query_id": "n7478",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-028",
+    "query_id": "n701",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "evaluation-031",
+    "query_id": "n8728",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   }
+  ],
+  "any": [
+   {
+    "family_id": "calibration-002",
+    "query_id": "n1808",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-002",
+    "query_id": "n2583",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-002",
+    "query_id": "n512",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-002",
+    "query_id": "n8538",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-002",
+    "query_id": "n3502",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5319",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5728",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n3573",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n5123",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-004",
+    "query_id": "n9930",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n4670",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n9449",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n260",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n2540",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-005",
+    "query_id": "n8742",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n6640",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n641",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n1156",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n5184",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-012",
+    "query_id": "n6559",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n6736",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n5709",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n2504",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n2707",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-014",
+    "query_id": "n7433",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n989",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n4091",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n5638",
+    "if_b_any": 1,
+    "if_b_all": 0,
+    "discriminating": true
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n7674",
+    "if_b_any": 0,
+    "if_b_all": 0,
+    "discriminating": false
+   },
+   {
+    "family_id": "calibration-015",
+    "query_id": "n1057",
+    "if_b_any": 1,
+    "if_b_all": 1,
+    "discriminating": false
+   }
+  ]
+ },
+ "stated": {
+  "all": "all",
+  "any": "any"
+ },
+ "rule_order": {
+  "all": [
+   "1100",
+   "1000"
+  ],
+  "any": [
+   "0100",
+   "0000"
+  ]
+ },
+ "seed_order": [
+  23,
+  37,
+  11
+ ],
+ "reading": {
+  "stage1": {
+   "short_share_below": 0.5,
+   "valid_min": 0.9,
+   "class_accuracy_min": 0.75,
+   "discriminating_accuracy_min": 0.75
+  },
+  "bands": {
+   "high": 0.75,
+   "key_items": 0.9,
+   "min_items": 8,
+   "min_items_stable_class": 4,
+   "min_adapters_per_rule": 2,
+   "min_items_single_adapter": 4
+  },
+  "base": {
+   "valid_min": 0.9,
+   "guard_class_accuracy_min": 0.75
+  },
+  "p1": {
+   "high": 0.1,
+   "inconsistent_from": 0.5
+  },
+  "repeat_items": 10,
+  "repeat_from_each_stage1_batch": {
+   "3": [
+    4,
+    3,
+    3
+   ],
+   "4": [
+    3,
+    3,
+    2,
+    2
+   ]
+  },
+  "low_band": "valid_opposite_share",
+  "replaced_min_share": 0.75,
+  "flip_unreadable_above": 0.25,
+  "flip_subtracted": false,
+  "seed_rule": "majority",
+  "joint": {
+   "pairing": "same_seed",
+   "unit": "one key item for one pair of adapters",
+   "denominator": "both adapters passed stage 1, finished stage 2 and answered the item correctly in stage 1",
+   "success": "both adapters give their own target under the real edit",
+   "role": "report_only",
+   "used_in": []
+  },
+  "unread_note": {
+   "applies": true,
+   "to": [
+    "both clauses used on the same item"
+   ],
+   "scope": "both rules of the group",
+   "unread": "not pooled, unless its stage-1 outputs show that it does not write reasoning"
+  },
+  "key_items": {
+   "threshold": 0.9,
+   "both_directions": true,
+   "between": "reported as \"mostly\", enters no other reading",
+   "same_item_contrast_partner_side": 0.9
+  },
+  "flip_unestimated": "report_only",
+  "stage2_reasoning": {
+   "short_share_below": 0.5,
+   "otherwise": "not pooled; counts as writing reasoning but not read"
+  },
+  "top_reading_states": [
+   "adapters pooled per rule of the group",
+   "adapters that do not write reasoning per rule"
+  ],
+  "any_group_carried_row": true,
+  "own_keep": {
+   "condition": "fewer than half of the key rule's own keep items (those right under the no-op edit) get the valid opposite answer",
+   "otherwise": "key items right, own keep items mostly lost: reported, not read as composing",
+   "items_per_adapter": {
+    "1100": 2,
+    "0000": 3
+   }
+  },
+  "valid_only": {
+   "floor": "0.75",
+   "quantities": [
+    "key items of the key rule, both named readings"
+   ],
+   "partner_side": "all answers, as in drafts 9 and 10",
+   "own_keep_items": "kept answers must be more than half of ALL own keep answers of the pooled adapters (an answer that is not valid counts against); at least half of the valid ones opposite = lost",
+   "floor_applies_to": "the pooled answers and each pooled adapter with at least min_items_single_adapter of these items",
+   "below_the_floor": "not read: band 'cut_off', reading key_answers_cut_off",
+   "not_valid_means": "cut off at the token limit or finished without a true/false answer; counted by cause in the analysis",
+   "shown_names": "every reading that rests on the key items is shown with the prefix 只就给出有效回答的关键题而言：",
+   "reported": "the number of answers that are not valid, on every reading of the key rule"
+  }
+ },
+ "group_order": [
+  "all",
+  "any"
+ ]
+}
